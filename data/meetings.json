@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:16:32.828598+00:00",
+  "generated_at": "2026-11-30T22:30:07.406526+00:00",
   "timezone": "America/New_York",
   "meetings": [
     {
@@ -6109,6 +6109,49 @@
       "discovered_at": "2026-11-24T23:52:59.048072+00:00"
     },
     {
+      "id": "ee0c91160bf5f662",
+      "district": "Lexington",
+      "date": "2026-11-30",
+      "time": "09:05",
+      "title": "Previous Versions Dec 1, 2026 \u2014\u2009Amended Nov 30, 2026 9:05 AM School Committee Hybrid Meeting - December 1, 2026 Revised Agenda 11/30/2026 @9:04 AM Download\u00a0\u25bc",
+      "source_url": "https://www.lexingtonma.gov/AgendaCenter/School-Committee-SC-52",
+      "links": [
+        {
+          "label": "Town Meeting",
+          "url": "https://www.lexingtonma.gov/565/Town-Meeting"
+        },
+        {
+          "label": "School Committee Meeting - Finance Subcommittee - December 1, 2026 Revised Agenda 11/24/2026 @ 9:06 AM",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4452"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4452"
+        },
+        {
+          "label": "School Committee Hybrid Meeting - December 1, 2026 Revised Agenda 11/30/2026 @9:04 AM",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4462"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4462"
+        },
+        {
+          "label": "Select Board Hybrid Financial Summit III Meeting Agenda with Appropriation Committee Capital Expenditures Committee, and",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_11182026-4442"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_11182026-4442"
+        },
+        {
+          "label": "School Committee Finance Subcommittee Meeting Agenda - November 17, 2026",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_11172026-4412"
+        }
+      ],
+      "discovered_at": "2026-11-30T22:30:07.406526+00:00"
+    },
+    {
       "id": "c8229eee1cca6e1e",
       "district": "Dudley-Charlton",
       "date": "2026-11-30",
@@ -6281,6 +6324,92 @@
       "discovered_at": "2026-11-18T20:28:49.977952+00:00"
     },
     {
+      "id": "c10fb24af2cf3991",
+      "district": "Lexington",
+      "date": "2026-12-01",
+      "time": "09:05",
+      "title": "Agenda Previous Versions Dec 1, 2026 \u2014\u2009Amended Nov 30, 2026 9:05 AM School Committee Hybrid Meeting - December 1, 2026 Revised Agenda 11/30/2026 @9:04 AM",
+      "source_url": "https://www.lexingtonma.gov/AgendaCenter/School-Committee-SC-52",
+      "links": [
+        {
+          "label": "Town Meeting",
+          "url": "https://www.lexingtonma.gov/565/Town-Meeting"
+        },
+        {
+          "label": "School Committee Meeting - Finance Subcommittee - December 1, 2026 Revised Agenda 11/24/2026 @ 9:06 AM",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4452"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4452"
+        },
+        {
+          "label": "School Committee Hybrid Meeting - December 1, 2026 Revised Agenda 11/30/2026 @9:04 AM",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4462"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4462"
+        },
+        {
+          "label": "Select Board Hybrid Financial Summit III Meeting Agenda with Appropriation Committee Capital Expenditures Committee, and",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_11182026-4442"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_11182026-4442"
+        },
+        {
+          "label": "School Committee Finance Subcommittee Meeting Agenda - November 17, 2026",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_11172026-4412"
+        }
+      ],
+      "discovered_at": "2026-11-30T22:30:07.406526+00:00"
+    },
+    {
+      "id": "5984c772b405ab17",
+      "district": "Lexington",
+      "date": "2026-12-01",
+      "time": "09:05",
+      "title": "Dec 1, 2026 \u2014\u2009Amended Nov 30, 2026 9:05 AM School Committee Hybrid Meeting - December 1, 2026 Revised Agenda 11/30/2026 @9:04 AM Download\u00a0\u25bc Agenda",
+      "source_url": "https://www.lexingtonma.gov/AgendaCenter/School-Committee-SC-52",
+      "links": [
+        {
+          "label": "Town Meeting",
+          "url": "https://www.lexingtonma.gov/565/Town-Meeting"
+        },
+        {
+          "label": "School Committee Meeting - Finance Subcommittee - December 1, 2026 Revised Agenda 11/24/2026 @ 9:06 AM",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4452"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4452"
+        },
+        {
+          "label": "School Committee Hybrid Meeting - December 1, 2026 Revised Agenda 11/30/2026 @9:04 AM",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4462"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4462"
+        },
+        {
+          "label": "Select Board Hybrid Financial Summit III Meeting Agenda with Appropriation Committee Capital Expenditures Committee, and",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_11182026-4442"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_11182026-4442"
+        },
+        {
+          "label": "School Committee Finance Subcommittee Meeting Agenda - November 17, 2026",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_11172026-4412"
+        }
+      ],
+      "discovered_at": "2026-11-30T22:30:07.406526+00:00"
+    },
+    {
       "id": "37cbe39c7d719b8c",
       "district": "Lexington",
       "date": "2026-12-01",
@@ -6301,7 +6430,7 @@
           "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4452"
         },
         {
-          "label": "School Committee Hybrid Meeting Agenda - December 1, 2026 - Revised Agenda 11/24/2026 @10:23 AM",
+          "label": "School Committee Hybrid Meeting - December 1, 2026 Revised Agenda 11/30/2026 @9:04 AM",
           "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4462"
         },
         {
@@ -6344,7 +6473,7 @@
           "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4452"
         },
         {
-          "label": "School Committee Hybrid Meeting Agenda - December 1, 2026 - Revised Agenda 11/24/2026 @10:23 AM",
+          "label": "School Committee Hybrid Meeting - December 1, 2026 Revised Agenda 11/30/2026 @9:04 AM",
           "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12012026-4462"
         },
         {
@@ -6623,6 +6752,49 @@
         }
       ],
       "discovered_at": "2026-11-18T20:28:49.977952+00:00"
+    },
+    {
+      "id": "8ee16fae97c728c8",
+      "district": "Masconomet",
+      "date": "2026-12-02",
+      "time": null,
+      "title": "Agenda and Materials Minutes December 02, 2026 December 02, 2026 November 18, 2026",
+      "source_url": "https://www.masconomet.org/school-committee/meeting-agenda-minutes-documents/minutes-agendas-and-documents",
+      "links": [
+        {
+          "label": "School Committee Meeting Live Stream",
+          "url": "https://www.masconomet.org/school-committee/live-meeting-stream"
+        },
+        {
+          "label": "Meeting Schedule",
+          "url": "https://www.masconomet.org/school-committee/meeting-schedule"
+        },
+        {
+          "label": "Meeting Agenda, Minutes, Documents",
+          "url": "https://www.masconomet.org/school-committee/meeting-agenda-minutes-documents/minutes-agendas-and-documents"
+        },
+        {
+          "label": "Minutes, Agendas, and Documents",
+          "url": "https://www.masconomet.org/school-committee/meeting-agenda-minutes-documents/minutes-agendas-and-documents"
+        },
+        {
+          "label": "Open Meeting Resources",
+          "url": "https://www.masconomet.org/school-committee/open-meeting-resources"
+        },
+        {
+          "label": "Live Meeting Stream",
+          "url": "https://www.masconomet.org/school-committee/live-meeting-stream"
+        },
+        {
+          "label": "CS2 Video Games",
+          "url": "https://www.masconomet.org/departments/business-computer-ed/cs2-video-games"
+        },
+        {
+          "label": "Public Meetings",
+          "url": "https://www.masconomet.org/public-meetings"
+        }
+      ],
+      "discovered_at": "2026-11-30T22:30:07.406526+00:00"
     },
     {
       "id": "35fdc7f2d4f8e2e8",
