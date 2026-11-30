@@ -1,59 +1,59 @@
 {
-  "checked_at": "2026-11-29T17:47:50.034436+00:00",
+  "checked_at": "2026-11-30T00:10:19.798165+00:00",
   "sources": {
     "arlington": {
       "district": "Arlington",
       "url": "https://www.arlingtonma.gov/town-governance/boards-and-committees/school-committee",
-      "sha256": "9bcedea14d9bd6c93619a26163697c4f63ecc70457aaf8990f44411cfdd7fc04",
+      "sha256": "c0975ed097e005b559917e93b5bea4548426eab4e8f13c849f7642754917ced9",
       "changed": true,
-      "last_checked": "2026-11-29T17:47:50.034436+00:00",
+      "last_checked": "2026-11-30T00:10:19.798165+00:00",
       "error": null
     },
     "dudley-charlton": {
       "district": "Dudley-Charlton",
       "url": "https://www.dcrsd.org/about-dcrsd/school-committee/upcoming-meeting-agendas",
-      "sha256": "1e82fc5bfd0de03d48759ac3788990fcb9eb407bb7cdf49ba02855edd20d0800",
+      "sha256": "1c7455afb12b7f97821835531f6f53dc35e08071fc83319a68ca198c46f7485a",
       "changed": true,
-      "last_checked": "2026-11-29T17:47:50.034436+00:00",
+      "last_checked": "2026-11-30T00:10:19.798165+00:00",
       "error": null
     },
     "lexington": {
       "district": "Lexington",
       "url": "https://www.lexingtonma.gov/AgendaCenter/School-Committee-SC-52",
-      "sha256": "16dc42f154f5126a8e13fa8ade0275669aa768369213c28caee7726f49fd1939",
+      "sha256": "0d89e8a70baf1d63dad7d967f51153b5a44a6da18572760fa4216f54b7ae7c97",
       "changed": true,
-      "last_checked": "2026-11-29T17:47:50.034436+00:00",
+      "last_checked": "2026-11-30T00:10:19.798165+00:00",
       "error": null
     },
     "masconomet": {
       "district": "Masconomet",
       "url": "https://www.masconomet.org/school-committee/meeting-agenda-minutes-documents/minutes-agendas-and-documents",
-      "sha256": "7e988b50f45b35cd8b47f472cf94a4900cdd782c3c185838ad0ee64843b64cd5",
+      "sha256": "6877b07ac50979ca930051593ade1b089a41486dc52dd939dc83c0016a959fdf",
       "changed": true,
-      "last_checked": "2026-11-29T17:47:50.034436+00:00",
+      "last_checked": "2026-11-30T00:10:19.798165+00:00",
       "error": null
     },
     "norton": {
       "district": "Norton",
       "url": "https://www.nortonma.gov/AgendaCenter/School-Committee-17",
-      "sha256": "eb2206f91a69c32acd9d5fef352481ca2c28be48622bc74038866c1ea63fa0b3",
+      "sha256": "b541091f27caf4a74179687ac2ee81a7e325e47d9dc2e57e04fdfc7b054686f5",
       "changed": true,
-      "last_checked": "2026-11-29T17:47:50.034436+00:00",
+      "last_checked": "2026-11-30T00:10:19.798165+00:00",
       "error": null
     },
     "somerville": {
       "district": "Somerville",
       "url": "https://somerville.k12.ma.us/district-leadership/somerville-school-committee/school-committee-meetings",
       "changed": false,
-      "last_checked": "2026-11-29T17:47:50.034436+00:00",
+      "last_checked": "2026-11-30T00:10:19.798165+00:00",
       "error": "HTTP Error 404: Not Found"
     },
     "springfield": {
       "district": "Springfield",
       "url": "https://www.springfieldpublicschools.com/school_committee/School_Committee_Subcommittee_Meeting_Agendas",
-      "sha256": "b88f2daa3ac14d21bf6dd64fe945b7c45096db327e920a329ab5d8f4fc0fc510",
+      "sha256": "425bab92219b0714259c9dd99cbdc75bb282c65bf45a7888962110059a2cc925",
       "changed": true,
-      "last_checked": "2026-11-29T17:47:50.034436+00:00",
+      "last_checked": "2026-11-30T00:10:19.798165+00:00",
       "error": null
     }
   }
