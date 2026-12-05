@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:53:45.917383+00:00",
+  "generated_at": "2026-12-05T11:54:09.829708+00:00",
   "timezone": "America/New_York",
   "meetings": [
     {
@@ -7311,6 +7311,92 @@
         }
       ],
       "discovered_at": "2026-11-24T23:52:59.048072+00:00"
+    },
+    {
+      "id": "8970cbb5c803fede",
+      "district": "Lexington",
+      "date": "2027-01-19",
+      "time": "14:47",
+      "title": "Download\u00a0\u25bc Agenda Jan 19, 2027 \u2014\u2009Posted Dec 2, 2026 2:47 PM School Committee Remote Meeting - January 19, 2027 AGENDA",
+      "source_url": "https://www.lexingtonma.gov/AgendaCenter/School-Committee-SC-52",
+      "links": [
+        {
+          "label": "Town Meeting",
+          "url": "https://www.lexingtonma.gov/565/Town-Meeting"
+        },
+        {
+          "label": "School Committee Hybrid Meeting - January 26, 2027 AGENDA",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01262027-4490"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01262027-4490"
+        },
+        {
+          "label": "School Committee Remote Meeting - January 19, 2027 AGENDA",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
+        },
+        {
+          "label": "Public Meetings",
+          "url": "https://www.lexingtonma.gov/calendar.aspx?CID=23"
+        },
+        {
+          "label": "Town Meeting",
+          "url": "https://www.lexingtonma.gov/townmeeting"
+        },
+        {
+          "label": "Copyright Notices",
+          "url": "https://www.lexingtonma.gov/copyright"
+        }
+      ],
+      "discovered_at": "2026-12-05T11:54:09.829708+00:00"
+    },
+    {
+      "id": "da652a7f803ee1bc",
+      "district": "Lexington",
+      "date": "2027-01-19",
+      "time": "14:47",
+      "title": "Jan 19, 2027 \u2014\u2009Posted Dec 2, 2026 2:47 PM School Committee Remote Meeting - January 19, 2027 AGENDA Download\u00a0\u25bc Agenda",
+      "source_url": "https://www.lexingtonma.gov/AgendaCenter/School-Committee-SC-52",
+      "links": [
+        {
+          "label": "Town Meeting",
+          "url": "https://www.lexingtonma.gov/565/Town-Meeting"
+        },
+        {
+          "label": "School Committee Hybrid Meeting - January 26, 2027 AGENDA",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01262027-4490"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01262027-4490"
+        },
+        {
+          "label": "School Committee Remote Meeting - January 19, 2027 AGENDA",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
+        },
+        {
+          "label": "Public Meetings",
+          "url": "https://www.lexingtonma.gov/calendar.aspx?CID=23"
+        },
+        {
+          "label": "Town Meeting",
+          "url": "https://www.lexingtonma.gov/townmeeting"
+        },
+        {
+          "label": "Copyright Notices",
+          "url": "https://www.lexingtonma.gov/copyright"
+        }
+      ],
+      "discovered_at": "2026-12-05T11:54:09.829708+00:00"
     }
   ]
 }
