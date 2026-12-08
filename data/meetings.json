@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:18:37.196181+00:00",
+  "generated_at": "2026-12-08T04:21:40.467990+00:00",
   "timezone": "America/New_York",
   "meetings": [
     {
@@ -7096,6 +7096,49 @@
         }
       ],
       "discovered_at": "2026-12-04T20:48:02.056578+00:00"
+    },
+    {
+      "id": "60d282e7dad3907c",
+      "district": "Norton",
+      "date": "2026-12-09",
+      "time": null,
+      "title": "Minutes Download Dec 9, 2026 Norton School Committee Meeting Agenda for 12/09/2026 Download\u00a0\u25bc",
+      "source_url": "https://www.nortonma.gov/AgendaCenter/School-Committee-17",
+      "links": [
+        {
+          "label": "Norton School Committee Meeting Agenda for 12/09/2026",
+          "url": "https://www.nortonma.gov/AgendaCenter/ViewFile/Agenda/_12092026-1083"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.nortonma.gov/AgendaCenter/ViewFile/Agenda/_12092026-1083"
+        },
+        {
+          "label": "Norton School Committee Meeting Agenda for 11/18/2026",
+          "url": "https://www.nortonma.gov/AgendaCenter/ViewFile/Agenda/_11182026-1063"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.nortonma.gov/AgendaCenter/ViewFile/Agenda/_11182026-1063"
+        },
+        {
+          "label": "School Committee Joint with Select Board Meeting Agenda for 11/12/2026",
+          "url": "https://www.nortonma.gov/AgendaCenter/ViewFile/Agenda/_11122026-1050"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.nortonma.gov/AgendaCenter/ViewFile/Agenda/_11122026-1050"
+        },
+        {
+          "label": "Norton School Committee Meeting Agenda for 10/28/2026",
+          "url": "https://www.nortonma.gov/AgendaCenter/ViewFile/Agenda/_10282026-1027"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.nortonma.gov/AgendaCenter/ViewFile/Agenda/_10282026-1027"
+        }
+      ],
+      "discovered_at": "2026-12-08T04:21:40.467990+00:00"
     },
     {
       "id": "47f86f5d42433311",
