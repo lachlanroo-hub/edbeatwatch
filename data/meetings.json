@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:37:50.083725+00:00",
+  "generated_at": "2026-12-31T21:22:57.770768+00:00",
   "timezone": "America/New_York",
   "meetings": [
     {
@@ -7313,6 +7313,49 @@
       "discovered_at": "2026-11-18T00:56:09.668748+00:00"
     },
     {
+      "id": "2f4834223eb83d58",
+      "district": "Lexington",
+      "date": "2026-12-31",
+      "time": "10:18",
+      "title": "Agenda Jan 5, 2027 \u2014\u2009Posted Dec 31, 2026 10:18 AM School Committee Policy Subcommittee Remote Meeting Agenda - January 5, 2027 Download\u00a0\u25bc",
+      "source_url": "https://www.lexingtonma.gov/AgendaCenter/School-Committee-SC-52",
+      "links": [
+        {
+          "label": "Town Meeting",
+          "url": "https://www.lexingtonma.gov/565/Town-Meeting"
+        },
+        {
+          "label": "School Committee Hybrid Meeting - January 26, 2027 AGENDA",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01262027-4490"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01262027-4490"
+        },
+        {
+          "label": "School Committee Remote Meeting - January 19, 2027 AGENDA",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
+        },
+        {
+          "label": "School Committee Policy Subcommittee Remote Meeting Agenda - January 5, 2027",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
+          "label": "Public Meetings",
+          "url": "https://www.lexingtonma.gov/calendar.aspx?CID=23"
+        }
+      ],
+      "discovered_at": "2026-12-31T21:22:57.770768+00:00"
+    },
+    {
       "id": "884cb4086242d21c",
       "district": "Springfield",
       "date": "2027-01-04",
@@ -7354,6 +7397,92 @@
         }
       ],
       "discovered_at": "2026-12-22T23:02:58.654959+00:00"
+    },
+    {
+      "id": "8cd12c62aa95db69",
+      "district": "Lexington",
+      "date": "2027-01-05",
+      "time": "10:18",
+      "title": "Download\u00a0\u25bc Agenda Jan 5, 2027 \u2014\u2009Posted Dec 31, 2026 10:18 AM School Committee Policy Subcommittee Remote Meeting Agenda - January 5, 2027",
+      "source_url": "https://www.lexingtonma.gov/AgendaCenter/School-Committee-SC-52",
+      "links": [
+        {
+          "label": "Town Meeting",
+          "url": "https://www.lexingtonma.gov/565/Town-Meeting"
+        },
+        {
+          "label": "School Committee Hybrid Meeting - January 26, 2027 AGENDA",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01262027-4490"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01262027-4490"
+        },
+        {
+          "label": "School Committee Remote Meeting - January 19, 2027 AGENDA",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
+        },
+        {
+          "label": "School Committee Policy Subcommittee Remote Meeting Agenda - January 5, 2027",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
+          "label": "Public Meetings",
+          "url": "https://www.lexingtonma.gov/calendar.aspx?CID=23"
+        }
+      ],
+      "discovered_at": "2026-12-31T21:22:57.770768+00:00"
+    },
+    {
+      "id": "1b3b48cc73698f62",
+      "district": "Lexington",
+      "date": "2027-01-05",
+      "time": "10:18",
+      "title": "Jan 5, 2027 \u2014\u2009Posted Dec 31, 2026 10:18 AM School Committee Policy Subcommittee Remote Meeting Agenda - January 5, 2027 Download\u00a0\u25bc Agenda",
+      "source_url": "https://www.lexingtonma.gov/AgendaCenter/School-Committee-SC-52",
+      "links": [
+        {
+          "label": "Town Meeting",
+          "url": "https://www.lexingtonma.gov/565/Town-Meeting"
+        },
+        {
+          "label": "School Committee Hybrid Meeting - January 26, 2027 AGENDA",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01262027-4490"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01262027-4490"
+        },
+        {
+          "label": "School Committee Remote Meeting - January 19, 2027 AGENDA",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
+        },
+        {
+          "label": "School Committee Policy Subcommittee Remote Meeting Agenda - January 5, 2027",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
+          "label": "Public Meetings",
+          "url": "https://www.lexingtonma.gov/calendar.aspx?CID=23"
+        }
+      ],
+      "discovered_at": "2026-12-31T21:22:57.770768+00:00"
     },
     {
       "id": "264cb948a3d4dacb",
@@ -7556,16 +7685,16 @@
           "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
         },
         {
+          "label": "School Committee Policy Subcommittee Remote Meeting Agenda - January 5, 2027",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
           "label": "Public Meetings",
           "url": "https://www.lexingtonma.gov/calendar.aspx?CID=23"
-        },
-        {
-          "label": "Town Meeting",
-          "url": "https://www.lexingtonma.gov/townmeeting"
-        },
-        {
-          "label": "Copyright Notices",
-          "url": "https://www.lexingtonma.gov/copyright"
         }
       ],
       "discovered_at": "2026-12-05T11:54:09.829708+00:00"
@@ -7599,16 +7728,16 @@
           "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
         },
         {
+          "label": "School Committee Policy Subcommittee Remote Meeting Agenda - January 5, 2027",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
           "label": "Public Meetings",
           "url": "https://www.lexingtonma.gov/calendar.aspx?CID=23"
-        },
-        {
-          "label": "Town Meeting",
-          "url": "https://www.lexingtonma.gov/townmeeting"
-        },
-        {
-          "label": "Copyright Notices",
-          "url": "https://www.lexingtonma.gov/copyright"
         }
       ],
       "discovered_at": "2026-12-05T11:54:09.829708+00:00"
@@ -7642,16 +7771,16 @@
           "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
         },
         {
+          "label": "School Committee Policy Subcommittee Remote Meeting Agenda - January 5, 2027",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
           "label": "Public Meetings",
           "url": "https://www.lexingtonma.gov/calendar.aspx?CID=23"
-        },
-        {
-          "label": "Town Meeting",
-          "url": "https://www.lexingtonma.gov/townmeeting"
-        },
-        {
-          "label": "Copyright Notices",
-          "url": "https://www.lexingtonma.gov/copyright"
         }
       ],
       "discovered_at": "2026-12-12T14:45:50.275968+00:00"
@@ -7685,16 +7814,16 @@
           "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01192027-4489"
         },
         {
+          "label": "School Committee Policy Subcommittee Remote Meeting Agenda - January 5, 2027",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://www.lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_01052027-4555"
+        },
+        {
           "label": "Public Meetings",
           "url": "https://www.lexingtonma.gov/calendar.aspx?CID=23"
-        },
-        {
-          "label": "Town Meeting",
-          "url": "https://www.lexingtonma.gov/townmeeting"
-        },
-        {
-          "label": "Copyright Notices",
-          "url": "https://www.lexingtonma.gov/copyright"
         }
       ],
       "discovered_at": "2026-12-12T14:45:50.275968+00:00"
